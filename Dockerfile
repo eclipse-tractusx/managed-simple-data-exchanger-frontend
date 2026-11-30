@@ -18,7 +18,7 @@
 # SPDX-License-Identifier: Apache-2.0
 ################################################################################
 # => Build container
-FROM node:23.1.0-alpine3.20 as builder
+FROM node:24.1.0-alpine3.20 as builder
 
 WORKDIR /app
 
